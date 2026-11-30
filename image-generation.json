@@ -93,7 +93,7 @@
         "es": "El flujo de Higgsfield para creatividades de anuncios con composición y tipografía; adjunta hasta ocho fotos del producto.",
         "pt": "O fluxo da Higgsfield para criativos de anúncios com composição e tipografia; anexa até oito fotos do produto."
       },
-      "endpoint": "https://api.higgsfield.ai/workflows/graphic-ads",
+      "endpoint": "https://api.higgsfield.ai/marketing-studio/image",
       "aspectRatios": {
         "16:9": "16:9",
         "9:16": "9:16",
@@ -107,11 +107,13 @@
         "aspect_ratio": "{aspectRatio}",
         "quality": "high",
         "resolution": "2k",
-        "enhance_prompt": false
+        "enhance_prompt": false,
+        "preset_id": "ef84af61-57cd-5f2e-b3ca-209d8038563c",
+        "moderation": "auto"
       },
       "references": {
         "encoding": "urls",
-        "endpoint": "https://api.higgsfield.ai/workflows/graphic-ads",
+        "endpoint": "https://api.higgsfield.ai/marketing-studio/image",
         "field": "image_urls",
         "maxImages": 8
       }
@@ -296,7 +298,7 @@
         "es": "El flujo de Higgsfield para imágenes de fichas de tienda; adjunta hasta ocho fotos del producto.",
         "pt": "O fluxo da Higgsfield para imagens de fichas de loja; anexa até oito fotos do produto."
       },
-      "endpoint": "https://api.higgsfield.ai/workflows/marketplace-design",
+      "endpoint": "https://api.higgsfield.ai/marketing-studio/image",
       "aspectRatios": {
         "16:9": "16:9",
         "9:16": "9:16",
@@ -310,11 +312,13 @@
         "aspect_ratio": "{aspectRatio}",
         "quality": "high",
         "resolution": "2k",
-        "enhance_prompt": false
+        "enhance_prompt": false,
+        "preset_id": "f188a40a-098a-5fb3-bffc-eedfeaf9ecd7",
+        "moderation": "auto"
       },
       "references": {
         "encoding": "urls",
-        "endpoint": "https://api.higgsfield.ai/workflows/marketplace-design",
+        "endpoint": "https://api.higgsfield.ai/marketing-studio/image",
         "field": "image_urls",
         "maxImages": 8
       }
@@ -326,7 +330,7 @@
         "es": "El flujo de Higgsfield para fotos de producto de campaña; adjunta hasta ocho fotos del producto.",
         "pt": "O fluxo da Higgsfield para fotos de produto de campanha; anexa até oito fotos do produto."
       },
-      "endpoint": "https://api.higgsfield.ai/workflows/product-shots",
+      "endpoint": "https://api.higgsfield.ai/marketing-studio/image",
       "aspectRatios": {
         "16:9": "16:9",
         "9:16": "9:16",
@@ -340,11 +344,13 @@
         "aspect_ratio": "{aspectRatio}",
         "quality": "high",
         "resolution": "2k",
-        "enhance_prompt": false
+        "enhance_prompt": false,
+        "preset_id": "05d695d1-ea1f-5d1a-92ef-1ed8642558b5",
+        "moderation": "auto"
       },
       "references": {
         "encoding": "urls",
-        "endpoint": "https://api.higgsfield.ai/workflows/product-shots",
+        "endpoint": "https://api.higgsfield.ai/marketing-studio/image",
         "field": "image_urls",
         "maxImages": 8
       }
